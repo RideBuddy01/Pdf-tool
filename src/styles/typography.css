@@ -1,0 +1,32 @@
+.heading-xl {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-heading);
+}
+
+.heading-lg {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-heading);
+}
+
+.heading-md {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-heading);
+}
+
+.text-base {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.text-sub {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-subtext);
+}
